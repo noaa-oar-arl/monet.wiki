@@ -9,4 +9,10 @@ The next step is to pair the data and observations.  MONET will automatically fe
 ```python
 va = monet.verify_aqs(concpath=glob('CONC_FILE'), gridcro='GRIDCRO2D', datapath='.')
 ```
-`va` now has a pandas DataFrame with the combined CMAQ and EPA data.  To see an the 
+`va` now has a pandas DataFrame with the combined CMAQ and EPA data.  You can use all of the pandas actions on the `va.df` object.  
+
+As an example for a time-series plot lets plot the Ozone concentration.  
+
+```python
+va.compare_param(param='OZONE',timeseries=True)
+```

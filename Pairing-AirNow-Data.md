@@ -4,7 +4,7 @@ In this tutorial an example of using MONET to compare to AirNow data is shown.  
 import monet
 from glob import glob
 ```
-The next step is to pair the data and observations.  MONET will automatically fetch data based on model dates from the [EPA AQS website](http://aqsdr1.epa.gov/aqsweb/aqstmp/airdata/download_files.html).  
+The next step is to pair the data and observations.  MONET will automatically fetch data based on model dates from the [AirNow Amazon S3 Server](https://files.airnowtech.org/?prefix=airnow/today/).  
 
 ```python
 va = monet.vairnow(concpath=glob('CONC_FILE'), gridcro='GRIDCRO2D', datapath='.')

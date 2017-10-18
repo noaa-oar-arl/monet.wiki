@@ -1,0 +1,1 @@
+In this example, an aeronet object will be created to pull aeronet measurements in the 

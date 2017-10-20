@@ -21,3 +21,15 @@ a.latlonbox = [0,-180,90,0]
 ```
 
 All data can then be accessed with the pandas dataframe, `a.df`
+
+There are also a few things in the aeronet object for utilities.  For one, to better compare to model results we provide a way to calculate the 550 nm AOD by the way of P.B. Russell et al. (2010). Here the AOD at 550nm is AOD550 = AOD500 * (550/500) ^ -alpha where alpha is the 440-870_Angstrom_Exponent.  
+
+```python
+a.calc_550nm()
+```
+
+A rudimentary dust detection algorithm is also supplied by that of Dubovik et al., 2002.  
+
+```python
+a.dust_detect()
+```

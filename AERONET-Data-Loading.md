@@ -34,6 +34,9 @@ A rudimentary dust detection algorithm is also supplied by that of Dubovik et al
 a.dust_detect()
 ```
 
+
+### References 
+
 Russell, P. B., Bergstrom, R. W., Shinozuka, Y., Clarke, A. D., DeCarlo, P. F., Jimenez, J. L., Livingston, J. M., Redemann, J., Dubovik, O., and Strawa, A.: Absorption Angstrom Exponent in AERONET and related data as an indicator of aerosol composition, Atmos. Chem. Phys., 10, 1155-1169, https://doi.org/10.5194/acp-10-1155-2010, 2010.
 
 Dubovik, O., B.N. Holben, T. Lapyonok, A. Sinyuk, M.I. Mishchenko, P. Yang, and I. Slutsker, 2002: Non-spherical aerosol retrieval method employing light scattering by spheroids. Geophys. Res. Lett., 29, no. 10, 1415, doi:10.1029/2001GL014506.

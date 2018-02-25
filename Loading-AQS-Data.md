@@ -1,4 +1,4 @@
-In this example, an aqs object will be created to pull aqs measurements from the [U.S. EPA Air](https://www.epa.gov/outdoor-air-quality-data)
+In this example, an aqs object will be created to pull aqs measurements from the [U.S. EPA Air Data Mart](https://www.epa.gov/outdoor-air-quality-data)
 
 First, create the monet object:
 

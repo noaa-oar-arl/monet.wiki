@@ -1,4 +1,4 @@
-In this example, an CEMSEmissions object will be created to pull CEMS (continuos emissions monitoring systems) measurements from the [U.S EPA site](ftp://newftp.epa.gov/DmDnLoad/emissions/)
+In this example, a CEMSEmissions object will be created to pull CEMS (continuos emissions monitoring systems) measurements from the [U.S EPA site](ftp://newftp.epa.gov/DmDnLoad/emissions/)
 
 First, create the monet object:
 
